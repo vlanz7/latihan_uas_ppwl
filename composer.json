@@ -1,0 +1,8 @@
+{
+    "name": "user/movie-watchlist",
+    "type": "project",
+    "require": {
+        "php": "^8.3",
+        "laravel/framework": "^13.0"
+    }
+}

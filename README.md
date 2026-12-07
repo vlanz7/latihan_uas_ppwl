@@ -1,4 +1,4 @@
-# FilmLog Backend — Movie Watchlist API
+# FilmLog Backend — Movie Watchlist API V 2.0
 
 Backend REST API untuk platform watchlist dan review film (terinspirasi Letterboxd dan IMDb), dibuat untuk **GDGoC UGM Open Recruitment — Back-End Assignment**.
 
